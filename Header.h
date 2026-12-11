@@ -1,0 +1,12 @@
+void prost_vstavki_voz(int* mass, int n);
+void prosе_vstavki_ub(int* mass, int n);
+void prost_obmen_ub(int* mass, int n);
+void prost_obmen_voz(int* mass, int n);
+void puzir_voz(int* mass, int n);
+void puzir_ub(int* mass, int n);
+void shell_voz(int* mass, int n);
+void shell_ub(int* mass, int n);
+void kvadr_ub(int* mass, int n);
+void kvadr_voz(int* mass, int n);
+void fast_ub(int* mass, int n);
+void fast_ub(int* mass, int n);
